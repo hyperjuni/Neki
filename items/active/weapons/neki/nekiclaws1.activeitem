@@ -22,12 +22,6 @@
   "animationCustom": {
     "animatedParts": {
       "parts": {
-        "weapon": {
-          "properties": {
-            "digTip": [1.0, 0.6],
-            "digSource1": [-1.5, 0.6]
-          }
-        },
         "swoosh": {
           "partStates": {
             "attack": {
@@ -61,14 +55,10 @@
   "elementalType": "physical",
 
   "primaryAbility": {
-    "scripts": ["/items/active/weapons/neki/nekipunchdig.lua"],
+    "scripts": ["/items/active/weapons/neki/nekipunch.lua"],
     "class": "Punch",
 
     "invulDelay": 0.01,
-
-    "tileDamage": 0.1,
-    "tileDamageRate": 1.0,
-    "damageTileDepth": 1,
 
     "fireTime": 0.1,
     "baseDps": 1.0,

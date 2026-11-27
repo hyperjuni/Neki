@@ -48,10 +48,10 @@ function update(dt)
   
     -- Paws given? If not, give 2 paws
     if not player.getProperty("pawsGiven", false) then
-      if not player.hasItem("nekiclaws1") then
+      if not player.hasItem("nekiclaws1dig") then
         -- sb.logInfo("Neki_noPawsGiven: Giving missing paws...")
-        player.giveItem("nekiclaws1")
-        player.giveItem("nekiclaws1")
+        player.giveItem("nekiclaws1dig")
+        player.giveItem("nekiclaws1dig")
       end
       player.setProperty("pawsGiven", true)
     end

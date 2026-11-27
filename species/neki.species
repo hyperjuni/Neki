@@ -190,6 +190,7 @@
       {"item": "nekiclaws6"},
 
     // Digging Claws
+      {"item": "nekiclaws1dig"},
       {"item": "nekiclaws2dig"},
       {"item": "nekiclaws3dig"},
       {"item": "nekiclaws4dig"},
@@ -204,6 +205,7 @@
       {"item": "nekiclaws5p"},
 
     // Remove Digging
+      {"item": "nekiclaws1digremove"},
       {"item": "nekiclaws2digremove"},
       {"item": "nekiclaws3digremove"},
       {"item": "nekiclaws4digremove"},
